@@ -1,0 +1,677 @@
+{
+    "date": "2026-11-29",
+    "screenings": [
+        {
+            "presentationCode": "369469",
+            "room": "1",
+            "start": "14:00",
+            "end": "15:24",
+            "title": "סודות פארק הדינוזאורים",
+            "availabilityRatio": 0.9756
+        },
+        {
+            "presentationCode": "369466",
+            "room": "1",
+            "start": "16:00",
+            "end": "17:46",
+            "title": "הכישרון של גברת הייסמית'",
+            "availabilityRatio": 0.9756
+        },
+        {
+            "presentationCode": "369467",
+            "room": "1",
+            "start": "18:15",
+            "end": "20:01",
+            "title": "הכישרון של גברת הייסמית'",
+            "availabilityRatio": 0.9756
+        },
+        {
+            "presentationCode": "369464",
+            "room": "1",
+            "start": "20:30",
+            "end": "22:30",
+            "title": "КАК ОГРАБИТЬ БАНК - How to Rob a Bank",
+            "availabilityRatio": 0.9756
+        },
+        {
+            "presentationCode": "369470",
+            "room": "2",
+            "start": "14:45",
+            "end": "16:30",
+            "title": "בחורים טובים 3",
+            "availabilityRatio": 0.9756
+        },
+        {
+            "presentationCode": "370189",
+            "room": "2",
+            "start": "17:00",
+            "end": "19:00",
+            "title": "וושינגטון הצעיר",
+            "availabilityRatio": 0.9756
+        },
+        {
+            "presentationCode": "370182",
+            "room": "2",
+            "start": "19:30",
+            "end": "21:08",
+            "title": "הנמלט",
+            "availabilityRatio": 0.9593
+        },
+        {
+            "presentationCode": "370185",
+            "room": "2",
+            "start": "21:40",
+            "end": "23:18",
+            "title": "הנמלט",
+            "availabilityRatio": 0.9756
+        },
+        {
+            "presentationCode": "370233",
+            "room": "3",
+            "start": "14:30",
+            "end": "16:11",
+            "title": "בלב הפרא",
+            "availabilityRatio": 0.9752
+        },
+        {
+            "presentationCode": "370234",
+            "room": "3",
+            "start": "16:45",
+            "end": "18:07",
+            "title": "שעתיד לבוא",
+            "availabilityRatio": 0.9876
+        },
+        {
+            "presentationCode": "370235",
+            "room": "3",
+            "start": "18:40",
+            "end": "20:02",
+            "title": "שעתיד לבוא",
+            "availabilityRatio": 0.9876
+        },
+        {
+            "presentationCode": "370242",
+            "room": "3",
+            "start": "20:30",
+            "end": "21:52",
+            "title": "שעתיד לבוא",
+            "availabilityRatio": 0.9876
+        },
+        {
+            "presentationCode": "370243",
+            "room": "3",
+            "start": "22:30",
+            "end": "23:52",
+            "title": "שעתיד לבוא",
+            "availabilityRatio": 0.9876
+        },
+        {
+            "presentationCode": "370248",
+            "room": "4",
+            "start": "15:00",
+            "end": "17:00",
+            "title": "סוס פרא תשע",
+            "availabilityRatio": 0.9815
+        },
+        {
+            "presentationCode": "370249",
+            "room": "4",
+            "start": "17:30",
+            "end": "19:30",
+            "title": "סוס פרא תשע",
+            "availabilityRatio": 0.9691
+        },
+        {
+            "presentationCode": "370250",
+            "room": "4",
+            "start": "20:00",
+            "end": "22:00",
+            "title": "סוס פרא תשע",
+            "availabilityRatio": 0.9691
+        },
+        {
+            "presentationCode": "370247",
+            "room": "4",
+            "start": "22:30",
+            "end": "00:15",
+            "title": "בעל בהזמנה",
+            "availabilityRatio": 0.9815
+        },
+        {
+            "presentationCode": "370251",
+            "room": "5",
+            "start": "14:30",
+            "end": "17:10",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.99
+        },
+        {
+            "presentationCode": "370252",
+            "room": "5",
+            "start": "17:45",
+            "end": "20:25",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.9925
+        },
+        {
+            "presentationCode": "370253",
+            "room": "5",
+            "start": "21:00",
+            "end": "23:40",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.9325
+        },
+        {
+            "presentationCode": "370266",
+            "room": "6",
+            "start": "14:15",
+            "end": "15:57",
+            "title": "הבדחן",
+            "availabilityRatio": 0.9836
+        },
+        {
+            "presentationCode": "370267",
+            "room": "6",
+            "start": "16:30",
+            "end": "18:12",
+            "title": "הבדחן",
+            "availabilityRatio": 0.9836
+        },
+        {
+            "presentationCode": "370268",
+            "room": "6",
+            "start": "18:45",
+            "end": "20:27",
+            "title": "הבדחן",
+            "availabilityRatio": 0.9836
+        },
+        {
+            "presentationCode": "370269",
+            "room": "6",
+            "start": "21:00",
+            "end": "22:42",
+            "title": "הבדחן",
+            "availabilityRatio": 0.9672
+        },
+        {
+            "presentationCode": "370270",
+            "room": "7",
+            "start": "14:45",
+            "end": "16:30",
+            "title": "פגוש את הכלה",
+            "availabilityRatio": 0.9936
+        },
+        {
+            "presentationCode": "370271",
+            "room": "7",
+            "start": "17:00",
+            "end": "18:45",
+            "title": "פגוש את הכלה",
+            "availabilityRatio": 0.9936
+        },
+        {
+            "presentationCode": "370272",
+            "room": "7",
+            "start": "19:15",
+            "end": "21:00",
+            "title": "פגוש את הכלה",
+            "availabilityRatio": 0.9776
+        },
+        {
+            "presentationCode": "370274",
+            "room": "7",
+            "start": "21:30",
+            "end": "23:15",
+            "title": "פגוש את הכלה",
+            "availabilityRatio": 0.9936
+        },
+        {
+            "presentationCode": "370281",
+            "room": "8",
+            "start": "15:30",
+            "end": "16:50",
+            "title": "שון כבשון: מצמרר מצחוק",
+            "availabilityRatio": 0.9804
+        },
+        {
+            "presentationCode": "370280",
+            "room": "8",
+            "start": "17:15",
+            "end": "18:46",
+            "title": "קופה ראשית",
+            "availabilityRatio": 0.9804
+        },
+        {
+            "presentationCode": "370279",
+            "room": "8",
+            "start": "19:15",
+            "end": "20:50",
+            "title": "לאן",
+            "availabilityRatio": 0.9804
+        },
+        {
+            "presentationCode": "370277",
+            "room": "8",
+            "start": "21:20",
+            "end": "23:30",
+            "title": "יער פרא",
+            "availabilityRatio": 0.9477
+        },
+        {
+            "presentationCode": "370282",
+            "room": "9",
+            "start": "15:10",
+            "end": "17:30",
+            "title": "שם קוד טהרן",
+            "availabilityRatio": 1.0
+        },
+        {
+            "presentationCode": "370283",
+            "room": "9",
+            "start": "18:00",
+            "end": "20:20",
+            "title": "שם קוד טהרן",
+            "availabilityRatio": 1.0
+        },
+        {
+            "presentationCode": "370284",
+            "room": "9",
+            "start": "20:50",
+            "end": "23:10",
+            "title": "שם קוד טהרן",
+            "availabilityRatio": 1.0
+        },
+        {
+            "presentationCode": "370285",
+            "room": "10",
+            "start": "14:00",
+            "end": "16:02",
+            "title": "קלאב קיד",
+            "availabilityRatio": 0.9862
+        },
+        {
+            "presentationCode": "370286",
+            "room": "10",
+            "start": "16:30",
+            "end": "18:32",
+            "title": "קלאב קיד",
+            "availabilityRatio": 0.9862
+        },
+        {
+            "presentationCode": "370287",
+            "room": "10",
+            "start": "19:00",
+            "end": "21:02",
+            "title": "קלאב קיד",
+            "availabilityRatio": 0.977
+        },
+        {
+            "presentationCode": "370288",
+            "room": "10",
+            "start": "21:30",
+            "end": "23:32",
+            "title": "קלאב קיד",
+            "availabilityRatio": 0.9862
+        },
+        {
+            "presentationCode": "370289",
+            "room": "11",
+            "start": "14:30",
+            "end": "16:06",
+            "title": "מרגלים מהאגדות",
+            "availabilityRatio": 0.992
+        },
+        {
+            "presentationCode": "370290",
+            "room": "11",
+            "start": "16:45",
+            "end": "19:25",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.992
+        },
+        {
+            "presentationCode": "370291",
+            "room": "11",
+            "start": "20:00",
+            "end": "22:40",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.9044
+        },
+        {
+            "presentationCode": "370295",
+            "room": "12",
+            "start": "14:25",
+            "end": "16:14",
+            "title": "עצמאות",
+            "availabilityRatio": 0.9744
+        },
+        {
+            "presentationCode": "370294",
+            "room": "12",
+            "start": "16:45",
+            "end": "18:45",
+            "title": "סקרוג'",
+            "availabilityRatio": 0.9744
+        },
+        {
+            "presentationCode": "370292",
+            "room": "12",
+            "start": "19:15",
+            "end": "20:55",
+            "title": "הכריסטופרים",
+            "availabilityRatio": 0.9744
+        },
+        {
+            "presentationCode": "370293",
+            "room": "12",
+            "start": "21:30",
+            "end": "23:30",
+            "title": "סקרוג'",
+            "availabilityRatio": 0.9231
+        },
+        {
+            "presentationCode": "370296",
+            "room": "13",
+            "start": "14:45",
+            "end": "16:45",
+            "title": "איך לשדוד בנק",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "370297",
+            "room": "13",
+            "start": "17:15",
+            "end": "19:15",
+            "title": "איך לשדוד בנק",
+            "availabilityRatio": 0.9576
+        },
+        {
+            "presentationCode": "370380",
+            "room": "13",
+            "start": "19:45",
+            "end": "21:45",
+            "title": "איך לשדוד בנק",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "370382",
+            "room": "13",
+            "start": "22:15",
+            "end": "00:15",
+            "title": "איך לשדוד בנק",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "370387",
+            "room": "14",
+            "start": "14:30",
+            "end": "16:00",
+            "title": "שרק - חגיגות 25 שנה!",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "370385",
+            "room": "14",
+            "start": "16:30",
+            "end": "18:17",
+            "title": "שיעור באהבה",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "370384",
+            "room": "14",
+            "start": "18:45",
+            "end": "21:39",
+            "title": "לראות את הכל",
+            "availabilityRatio": 0.9492
+        },
+        {
+            "presentationCode": "370386",
+            "room": "14",
+            "start": "22:10",
+            "end": "23:57",
+            "title": "שיעור באהבה",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "370390",
+            "room": "15",
+            "start": "14:00",
+            "end": "16:52",
+            "title": "האודיסאה",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "370392",
+            "room": "15",
+            "start": "17:15",
+            "end": "20:07",
+            "title": "האודיסאה",
+            "availabilityRatio": 0.9576
+        },
+        {
+            "presentationCode": "370395",
+            "room": "15",
+            "start": "20:35",
+            "end": "22:02",
+            "title": "תמונות יפואיות 2",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "370394",
+            "room": "15",
+            "start": "22:30",
+            "end": "00:13",
+            "title": "מחר יהיה טוב",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "370396",
+            "room": "16",
+            "start": "14:00",
+            "end": "16:54",
+            "title": "לראות את הכל",
+            "availabilityRatio": 0.9835
+        },
+        {
+            "presentationCode": "370409",
+            "room": "16",
+            "start": "17:30",
+            "end": "20:24",
+            "title": "לראות את הכל",
+            "availabilityRatio": 0.956
+        },
+        {
+            "presentationCode": "370410",
+            "room": "16",
+            "start": "21:00",
+            "end": "23:54",
+            "title": "לראות את הכל",
+            "availabilityRatio": 0.8901
+        },
+        {
+            "presentationCode": "370415",
+            "room": "17",
+            "start": "14:30",
+            "end": "15:58",
+            "title": "פיניק: להציל את המפלצות",
+            "availabilityRatio": 0.9835
+        },
+        {
+            "presentationCode": "370411",
+            "room": "17",
+            "start": "16:30",
+            "end": "18:25",
+            "title": "נמר של נייר",
+            "availabilityRatio": 0.9835
+        },
+        {
+            "presentationCode": "370413",
+            "room": "17",
+            "start": "19:00",
+            "end": "20:55",
+            "title": "נמר של נייר",
+            "availabilityRatio": 0.9835
+        },
+        {
+            "presentationCode": "370414",
+            "room": "17",
+            "start": "21:30",
+            "end": "23:25",
+            "title": "נמר של נייר",
+            "availabilityRatio": 0.9835
+        },
+        {
+            "presentationCode": "370425",
+            "room": "18",
+            "start": "15:30",
+            "end": "17:02",
+            "title": "נעלמת ללא עקבות",
+            "availabilityRatio": 0.973
+        },
+        {
+            "presentationCode": "370427",
+            "room": "18",
+            "start": "17:30",
+            "end": "19:02",
+            "title": "נעלמת ללא עקבות",
+            "availabilityRatio": 0.973
+        },
+        {
+            "presentationCode": "370428",
+            "room": "18",
+            "start": "19:30",
+            "end": "21:02",
+            "title": "נעלמת ללא עקבות",
+            "availabilityRatio": 0.9369
+        },
+        {
+            "presentationCode": "370429",
+            "room": "18",
+            "start": "21:30",
+            "end": "23:02",
+            "title": "נעלמת ללא עקבות",
+            "availabilityRatio": 0.973
+        },
+        {
+            "presentationCode": "370430",
+            "room": "19",
+            "start": "15:00",
+            "end": "17:40",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.9902
+        },
+        {
+            "presentationCode": "370431",
+            "room": "19",
+            "start": "18:15",
+            "end": "20:55",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.9902
+        },
+        {
+            "presentationCode": "370432",
+            "room": "19",
+            "start": "21:30",
+            "end": "00:10",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.9804
+        },
+        {
+            "presentationCode": "370433",
+            "room": "20",
+            "start": "14:00",
+            "end": "16:40",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 1.0
+        },
+        {
+            "presentationCode": "370434",
+            "room": "20",
+            "start": "17:15",
+            "end": "19:55",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.9274
+        },
+        {
+            "presentationCode": "370435",
+            "room": "20",
+            "start": "20:30",
+            "end": "23:10",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.9355
+        },
+        {
+            "presentationCode": "370436",
+            "room": "21",
+            "start": "17:30",
+            "end": "20:24",
+            "title": "לראות את הכל",
+            "availabilityRatio": 1.0
+        },
+        {
+            "presentationCode": "370437",
+            "room": "21",
+            "start": "21:00",
+            "end": "23:54",
+            "title": "לראות את הכל",
+            "availabilityRatio": 1.0
+        },
+        {
+            "presentationCode": "370438",
+            "room": "22",
+            "start": "17:00",
+            "end": "18:45",
+            "title": "פגוש את הכלה",
+            "availabilityRatio": 1.0
+        },
+        {
+            "presentationCode": "370439",
+            "room": "22",
+            "start": "19:30",
+            "end": "21:15",
+            "title": "פגוש את הכלה",
+            "availabilityRatio": 0.9259
+        },
+        {
+            "presentationCode": "370440",
+            "room": "22",
+            "start": "22:00",
+            "end": "23:45",
+            "title": "פגוש את הכלה",
+            "availabilityRatio": 0.8889
+        },
+        {
+            "presentationCode": "370441",
+            "room": "23",
+            "start": "18:15",
+            "end": "20:55",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.9714
+        },
+        {
+            "presentationCode": "370442",
+            "room": "23",
+            "start": "21:30",
+            "end": "00:10",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.8429
+        },
+        {
+            "presentationCode": "370443",
+            "room": "24",
+            "start": "18:15",
+            "end": "20:17",
+            "title": "קלאב קיד",
+            "availabilityRatio": 1.0
+        },
+        {
+            "presentationCode": "371330",
+            "room": "24",
+            "start": "21:00",
+            "end": "23:40",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.9286
+        }
+    ]
+}
