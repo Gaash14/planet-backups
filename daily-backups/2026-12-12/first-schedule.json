@@ -1,0 +1,1165 @@
+{
+    "date": "2026-12-12",
+    "screenings": [
+        {
+            "presentationCode": "380002",
+            "room": "1",
+            "start": "00:25",
+            "end": "02:03",
+            "title": "הנמלט",
+            "availabilityRatio": 0.9756
+        },
+        {
+            "presentationCode": "379998",
+            "room": "1",
+            "start": "10:45",
+            "end": "12:05",
+            "title": "הקרב על הבית",
+            "availabilityRatio": 0.9431
+        },
+        {
+            "presentationCode": "379999",
+            "room": "1",
+            "start": "12:30",
+            "end": "13:50",
+            "title": "הקרב על הבית",
+            "availabilityRatio": 0.9512
+        },
+        {
+            "presentationCode": "380000",
+            "room": "1",
+            "start": "14:15",
+            "end": "15:35",
+            "title": "הקרב על הבית",
+            "availabilityRatio": 0.9756
+        },
+        {
+            "presentationCode": "380001",
+            "room": "1",
+            "start": "16:00",
+            "end": "17:20",
+            "title": "הקרב על הבית",
+            "availabilityRatio": 0.9756
+        },
+        {
+            "presentationCode": "359436",
+            "room": "1",
+            "start": "18:00",
+            "end": "20:35",
+            "title": "חולית: חלק ראשון",
+            "availabilityRatio": 0.878
+        },
+        {
+            "presentationCode": "359440",
+            "room": "1",
+            "start": "21:15",
+            "end": "00:01",
+            "title": "חולית: חלק שני",
+            "availabilityRatio": 0.8211
+        },
+        {
+            "presentationCode": "380008",
+            "room": "2",
+            "start": "00:05",
+            "end": "01:45",
+            "title": "פנתר כפול",
+            "availabilityRatio": 0.9756
+        },
+        {
+            "presentationCode": "380003",
+            "room": "2",
+            "start": "10:00",
+            "end": "12:52",
+            "title": "האודיסאה",
+            "availabilityRatio": 0.9593
+        },
+        {
+            "presentationCode": "380004",
+            "room": "2",
+            "start": "13:20",
+            "end": "16:12",
+            "title": "האודיסאה",
+            "availabilityRatio": 0.7886
+        },
+        {
+            "presentationCode": "380005",
+            "room": "2",
+            "start": "16:40",
+            "end": "18:20",
+            "title": "פנתר כפול",
+            "availabilityRatio": 0.9593
+        },
+        {
+            "presentationCode": "380006",
+            "room": "2",
+            "start": "19:10",
+            "end": "20:50",
+            "title": "פנתר כפול",
+            "availabilityRatio": 0.9593
+        },
+        {
+            "presentationCode": "380007",
+            "room": "2",
+            "start": "21:40",
+            "end": "23:20",
+            "title": "פנתר כפול",
+            "availabilityRatio": 0.9756
+        },
+        {
+            "presentationCode": "379994",
+            "room": "3",
+            "start": "00:00",
+            "end": "01:39",
+            "title": "ליידי נאסקה",
+            "availabilityRatio": 0.9876
+        },
+        {
+            "presentationCode": "380009",
+            "room": "3",
+            "start": "10:00",
+            "end": "11:24",
+            "title": "סודות פארק הדינוזאורים",
+            "availabilityRatio": 0.9876
+        },
+        {
+            "presentationCode": "380010",
+            "room": "3",
+            "start": "11:50",
+            "end": "13:14",
+            "title": "סודות פארק הדינוזאורים",
+            "availabilityRatio": 0.9876
+        },
+        {
+            "presentationCode": "380011",
+            "room": "3",
+            "start": "13:40",
+            "end": "15:04",
+            "title": "סודות פארק הדינוזאורים",
+            "availabilityRatio": 0.9441
+        },
+        {
+            "presentationCode": "379995",
+            "room": "3",
+            "start": "15:30",
+            "end": "17:09",
+            "title": "ליידי נאסקה",
+            "availabilityRatio": 0.9752
+        },
+        {
+            "presentationCode": "379991",
+            "room": "3",
+            "start": "17:40",
+            "end": "19:19",
+            "title": "ליידי נאסקה",
+            "availabilityRatio": 0.9876
+        },
+        {
+            "presentationCode": "379992",
+            "room": "3",
+            "start": "19:45",
+            "end": "21:24",
+            "title": "ליידי נאסקה",
+            "availabilityRatio": 0.9876
+        },
+        {
+            "presentationCode": "379993",
+            "room": "3",
+            "start": "21:50",
+            "end": "23:29",
+            "title": "ליידי נאסקה",
+            "availabilityRatio": 0.9876
+        },
+        {
+            "presentationCode": "380047",
+            "room": "4",
+            "start": "10:00",
+            "end": "11:41",
+            "title": "בלב הפרא",
+            "availabilityRatio": 0.9568
+        },
+        {
+            "presentationCode": "380049",
+            "room": "4",
+            "start": "12:15",
+            "end": "14:12",
+            "title": "האהבות שלנו",
+            "availabilityRatio": 0.9321
+        },
+        {
+            "presentationCode": "379956",
+            "room": "4",
+            "start": "14:45",
+            "end": "16:30",
+            "title": "פגוש את הכלה",
+            "availabilityRatio": 0.8457
+        },
+        {
+            "presentationCode": "380050",
+            "room": "4",
+            "start": "17:00",
+            "end": "18:45",
+            "title": "פגוש את הכלה",
+            "availabilityRatio": 0.9012
+        },
+        {
+            "presentationCode": "380066",
+            "room": "4",
+            "start": "19:15",
+            "end": "21:00",
+            "title": "פגוש את הכלה",
+            "availabilityRatio": 0.858
+        },
+        {
+            "presentationCode": "379963",
+            "room": "4",
+            "start": "21:30",
+            "end": "23:15",
+            "title": "פגוש את הכלה",
+            "availabilityRatio": 0.9568
+        },
+        {
+            "presentationCode": "380067",
+            "room": "4",
+            "start": "23:45",
+            "end": "01:30",
+            "title": "פגוש את הכלה",
+            "availabilityRatio": 0.9815
+        },
+        {
+            "presentationCode": "379942",
+            "room": "5",
+            "start": "10:30",
+            "end": "13:10",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.95
+        },
+        {
+            "presentationCode": "379938",
+            "room": "5",
+            "start": "13:45",
+            "end": "16:25",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.925
+        },
+        {
+            "presentationCode": "359416",
+            "room": "5",
+            "start": "17:00",
+            "end": "19:35",
+            "title": "חולית: חלק ראשון",
+            "availabilityRatio": 0.715
+        },
+        {
+            "presentationCode": "359420",
+            "room": "5",
+            "start": "20:15",
+            "end": "23:01",
+            "title": "חולית: חלק שני",
+            "availabilityRatio": 0.32
+        },
+        {
+            "presentationCode": "379951",
+            "room": "5",
+            "start": "23:30",
+            "end": "02:10",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.9925
+        },
+        {
+            "presentationCode": "380013",
+            "room": "6",
+            "start": "11:00",
+            "end": "12:55",
+            "title": "נמר של נייר",
+            "availabilityRatio": 0.9754
+        },
+        {
+            "presentationCode": "379957",
+            "room": "6",
+            "start": "13:30",
+            "end": "15:32",
+            "title": "קלאב קיד",
+            "availabilityRatio": 0.9508
+        },
+        {
+            "presentationCode": "380053",
+            "room": "6",
+            "start": "16:00",
+            "end": "18:02",
+            "title": "קלאב קיד",
+            "availabilityRatio": 0.9836
+        },
+        {
+            "presentationCode": "379990",
+            "room": "6",
+            "start": "18:45",
+            "end": "20:27",
+            "title": "הבדחן",
+            "availabilityRatio": 0.9016
+        },
+        {
+            "presentationCode": "380068",
+            "room": "6",
+            "start": "21:00",
+            "end": "22:42",
+            "title": "הבדחן",
+            "availabilityRatio": 0.9344
+        },
+        {
+            "presentationCode": "380069",
+            "room": "6",
+            "start": "23:15",
+            "end": "00:57",
+            "title": "הבדחן",
+            "availabilityRatio": 0.9836
+        },
+        {
+            "presentationCode": "380016",
+            "room": "7",
+            "start": "00:00",
+            "end": "01:22",
+            "title": "שעתיד לבוא",
+            "availabilityRatio": 0.9936
+        },
+        {
+            "presentationCode": "380014",
+            "room": "7",
+            "start": "10:00",
+            "end": "11:43",
+            "title": "הקס: עולם מכושף",
+            "availabilityRatio": 0.9137
+        },
+        {
+            "presentationCode": "380015",
+            "room": "7",
+            "start": "12:10",
+            "end": "13:53",
+            "title": "הקס: עולם מכושף",
+            "availabilityRatio": 0.9137
+        },
+        {
+            "presentationCode": "379965",
+            "room": "7",
+            "start": "14:20",
+            "end": "16:03",
+            "title": "הקס: עולם מכושף",
+            "availabilityRatio": 0.9681
+        },
+        {
+            "presentationCode": "380054",
+            "room": "7",
+            "start": "16:30",
+            "end": "18:13",
+            "title": "הקס: עולם מכושף",
+            "availabilityRatio": 0.9936
+        },
+        {
+            "presentationCode": "380055",
+            "room": "7",
+            "start": "18:40",
+            "end": "20:23",
+            "title": "הקס: עולם מכושף",
+            "availabilityRatio": 0.9872
+        },
+        {
+            "presentationCode": "379966",
+            "room": "7",
+            "start": "20:50",
+            "end": "23:30",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.9712
+        },
+        {
+            "presentationCode": "380017",
+            "room": "8",
+            "start": "00:00",
+            "end": "01:43",
+            "title": "הקס: עולם מכושף",
+            "availabilityRatio": 0.9804
+        },
+        {
+            "presentationCode": "379959",
+            "room": "8",
+            "start": "10:45",
+            "end": "12:17",
+            "title": "וונדר-דוג",
+            "availabilityRatio": 0.9542
+        },
+        {
+            "presentationCode": "380018",
+            "room": "8",
+            "start": "12:45",
+            "end": "14:17",
+            "title": "וונדר-דוג",
+            "availabilityRatio": 0.9804
+        },
+        {
+            "presentationCode": "380019",
+            "room": "8",
+            "start": "14:45",
+            "end": "16:17",
+            "title": "וונדר-דוג",
+            "availabilityRatio": 0.9804
+        },
+        {
+            "presentationCode": "379988",
+            "room": "8",
+            "start": "16:45",
+            "end": "17:56",
+            "title": "שועל וארנבת מצילים את היער",
+            "availabilityRatio": 0.9804
+        },
+        {
+            "presentationCode": "379960",
+            "room": "8",
+            "start": "18:30",
+            "end": "21:10",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.7386
+        },
+        {
+            "presentationCode": "379958",
+            "room": "8",
+            "start": "21:45",
+            "end": "23:28",
+            "title": "הקס: עולם מכושף",
+            "availabilityRatio": 0.9673
+        },
+        {
+            "presentationCode": "380020",
+            "room": "9",
+            "start": "10:00",
+            "end": "11:25",
+            "title": "הקסם הצפוני",
+            "availabilityRatio": 0.8736
+        },
+        {
+            "presentationCode": "380021",
+            "room": "9",
+            "start": "12:00",
+            "end": "13:25",
+            "title": "הקסם הצפוני",
+            "availabilityRatio": 0.931
+        },
+        {
+            "presentationCode": "379961",
+            "room": "9",
+            "start": "14:00",
+            "end": "15:25",
+            "title": "הקסם הצפוני",
+            "availabilityRatio": 1.0
+        },
+        {
+            "presentationCode": "379955",
+            "room": "9",
+            "start": "16:00",
+            "end": "17:25",
+            "title": "הקסם הצפוני",
+            "availabilityRatio": 0.9195
+        },
+        {
+            "presentationCode": "380070",
+            "room": "9",
+            "start": "18:00",
+            "end": "20:00",
+            "title": "КАК ОГРАБИТЬ БАНК - How to Rob a Bank",
+            "availabilityRatio": 0.9195
+        },
+        {
+            "presentationCode": "380056",
+            "room": "9",
+            "start": "20:30",
+            "end": "22:15",
+            "title": "ЗНАКОМСТВО С ФАКЕРАМИ: НОВАЯ ГЛАВА - Foc",
+            "availabilityRatio": 0.977
+        },
+        {
+            "presentationCode": "379967",
+            "room": "9",
+            "start": "22:45",
+            "end": "00:13",
+            "title": "אליז תחת השפעה",
+            "availabilityRatio": 1.0
+        },
+        {
+            "presentationCode": "379962",
+            "room": "10",
+            "start": "10:15",
+            "end": "12:55",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.9032
+        },
+        {
+            "presentationCode": "380023",
+            "room": "10",
+            "start": "13:30",
+            "end": "16:10",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.8618
+        },
+        {
+            "presentationCode": "380058",
+            "room": "10",
+            "start": "16:45",
+            "end": "19:25",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.9309
+        },
+        {
+            "presentationCode": "379968",
+            "room": "10",
+            "start": "20:00",
+            "end": "22:40",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.7742
+        },
+        {
+            "presentationCode": "380024",
+            "room": "10",
+            "start": "23:15",
+            "end": "01:55",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.9862
+        },
+        {
+            "presentationCode": "380026",
+            "room": "11",
+            "start": "10:30",
+            "end": "12:17",
+            "title": "חתול תעלול: הסרט",
+            "availabilityRatio": 0.8924
+        },
+        {
+            "presentationCode": "380027",
+            "room": "11",
+            "start": "12:45",
+            "end": "14:32",
+            "title": "חתול תעלול: הסרט",
+            "availabilityRatio": 0.8367
+        },
+        {
+            "presentationCode": "379987",
+            "room": "11",
+            "start": "15:00",
+            "end": "16:47",
+            "title": "חתול תעלול: הסרט",
+            "availabilityRatio": 0.9482
+        },
+        {
+            "presentationCode": "380059",
+            "room": "11",
+            "start": "17:15",
+            "end": "19:02",
+            "title": "חתול תעלול: הסרט",
+            "availabilityRatio": 0.9681
+        },
+        {
+            "presentationCode": "380025",
+            "room": "11",
+            "start": "19:30",
+            "end": "21:17",
+            "title": "חתול תעלול: הסרט",
+            "availabilityRatio": 0.9841
+        },
+        {
+            "presentationCode": "379969",
+            "room": "11",
+            "start": "21:45",
+            "end": "00:39",
+            "title": "לראות את הכל",
+            "availabilityRatio": 0.9761
+        },
+        {
+            "presentationCode": "380028",
+            "room": "12",
+            "start": "00:00",
+            "end": "02:10",
+            "title": "מלך הדבורים",
+            "availabilityRatio": 0.9744
+        },
+        {
+            "presentationCode": "380029",
+            "room": "12",
+            "start": "10:30",
+            "end": "11:41",
+            "title": "שועל וארנבת מצילים את היער",
+            "availabilityRatio": 0.9744
+        },
+        {
+            "presentationCode": "380030",
+            "room": "12",
+            "start": "12:15",
+            "end": "13:26",
+            "title": "שועל וארנבת מצילים את היער",
+            "availabilityRatio": 0.9744
+        },
+        {
+            "presentationCode": "379971",
+            "room": "12",
+            "start": "14:00",
+            "end": "15:11",
+            "title": "שועל וארנבת מצילים את היער",
+            "availabilityRatio": 0.9744
+        },
+        {
+            "presentationCode": "380060",
+            "room": "12",
+            "start": "15:45",
+            "end": "17:55",
+            "title": "מלך הדבורים",
+            "availabilityRatio": 0.9573
+        },
+        {
+            "presentationCode": "380061",
+            "room": "12",
+            "start": "18:30",
+            "end": "20:40",
+            "title": "מלך הדבורים",
+            "availabilityRatio": 0.9744
+        },
+        {
+            "presentationCode": "379964",
+            "room": "12",
+            "start": "21:15",
+            "end": "23:25",
+            "title": "מלך הדבורים",
+            "availabilityRatio": 0.9573
+        },
+        {
+            "presentationCode": "380032",
+            "room": "13",
+            "start": "00:00",
+            "end": "01:40",
+            "title": "שטח אש",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "379981",
+            "room": "13",
+            "start": "10:45",
+            "end": "12:23",
+            "title": "האי הנעלם",
+            "availabilityRatio": 0.9576
+        },
+        {
+            "presentationCode": "380031",
+            "room": "13",
+            "start": "12:50",
+            "end": "14:28",
+            "title": "האי הנעלם",
+            "availabilityRatio": 0.8729
+        },
+        {
+            "presentationCode": "380062",
+            "room": "13",
+            "start": "14:55",
+            "end": "16:33",
+            "title": "האי הנעלם",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "380071",
+            "room": "13",
+            "start": "17:00",
+            "end": "19:00",
+            "title": "СКРУДЖ - Ebenezer",
+            "availabilityRatio": 0.7627
+        },
+        {
+            "presentationCode": "380065",
+            "room": "13",
+            "start": "19:30",
+            "end": "21:10",
+            "title": "שטח אש",
+            "availabilityRatio": 0.822
+        },
+        {
+            "presentationCode": "380063",
+            "room": "13",
+            "start": "21:40",
+            "end": "23:33",
+            "title": "ג'ורג' מייקל: FAITH ההופעה",
+            "availabilityRatio": 0.9576
+        },
+        {
+            "presentationCode": "380033",
+            "room": "14",
+            "start": "00:00",
+            "end": "02:08",
+            "title": "אני רוקי",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "380034",
+            "room": "14",
+            "start": "11:30",
+            "end": "13:03",
+            "title": "אספן המשאלות",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "379985",
+            "room": "14",
+            "start": "13:40",
+            "end": "15:16",
+            "title": "מרגלים מהאגדות",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "379982",
+            "room": "14",
+            "start": "15:45",
+            "end": "17:53",
+            "title": "אני רוקי",
+            "availabilityRatio": 0.7797
+        },
+        {
+            "presentationCode": "379983",
+            "room": "14",
+            "start": "18:30",
+            "end": "20:38",
+            "title": "אני רוקי",
+            "availabilityRatio": 0.7203
+        },
+        {
+            "presentationCode": "379984",
+            "room": "14",
+            "start": "21:15",
+            "end": "23:23",
+            "title": "אני רוקי",
+            "availabilityRatio": 0.8559
+        },
+        {
+            "presentationCode": "380036",
+            "room": "15",
+            "start": "00:00",
+            "end": "02:04",
+            "title": "עצום!",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "380037",
+            "room": "15",
+            "start": "10:20",
+            "end": "11:48",
+            "title": "פיניק: להציל את המפלצות",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "380035",
+            "room": "15",
+            "start": "12:30",
+            "end": "14:04",
+            "title": "טד החוקר ומנורת הקסמים",
+            "availabilityRatio": 0.9576
+        },
+        {
+            "presentationCode": "379979",
+            "room": "15",
+            "start": "14:30",
+            "end": "16:00",
+            "title": "מיניונים ומפלצות",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "379986",
+            "room": "15",
+            "start": "16:45",
+            "end": "18:28",
+            "title": "הקס: עולם מכושף",
+            "availabilityRatio": 0.9576
+        },
+        {
+            "presentationCode": "379989",
+            "room": "15",
+            "start": "19:00",
+            "end": "21:04",
+            "title": "עצום!",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "379970",
+            "room": "15",
+            "start": "21:30",
+            "end": "23:34",
+            "title": "עצום!",
+            "availabilityRatio": 0.9492
+        },
+        {
+            "presentationCode": "380039",
+            "room": "16",
+            "start": "11:00",
+            "end": "12:30",
+            "title": "מפרץ ההרפתקאות: אי הדינוזאורים",
+            "availabilityRatio": 0.9176
+        },
+        {
+            "presentationCode": "380040",
+            "room": "16",
+            "start": "13:00",
+            "end": "14:30",
+            "title": "שרק - חגיגות 25 שנה!",
+            "availabilityRatio": 0.9615
+        },
+        {
+            "presentationCode": "379978",
+            "room": "16",
+            "start": "15:00",
+            "end": "16:34",
+            "title": "טד החוקר ומנורת הקסמים",
+            "availabilityRatio": 0.9725
+        },
+        {
+            "presentationCode": "379977",
+            "room": "16",
+            "start": "17:00",
+            "end": "18:50",
+            "title": "מי מפחד מסנטה? 2",
+            "availabilityRatio": 0.9341
+        },
+        {
+            "presentationCode": "379976",
+            "room": "16",
+            "start": "19:15",
+            "end": "21:05",
+            "title": "מי מפחד מסנטה? 2",
+            "availabilityRatio": 0.956
+        },
+        {
+            "presentationCode": "379975",
+            "room": "16",
+            "start": "21:30",
+            "end": "23:20",
+            "title": "מי מפחד מסנטה? 2",
+            "availabilityRatio": 0.9725
+        },
+        {
+            "presentationCode": "380038",
+            "room": "16",
+            "start": "23:45",
+            "end": "01:35",
+            "title": "מי מפחד מסנטה? 2",
+            "availabilityRatio": 0.9725
+        },
+        {
+            "presentationCode": "379974",
+            "room": "17",
+            "start": "10:00",
+            "end": "12:54",
+            "title": "לראות את הכל",
+            "availabilityRatio": 0.9231
+        },
+        {
+            "presentationCode": "380041",
+            "room": "17",
+            "start": "13:20",
+            "end": "16:14",
+            "title": "לראות את הכל",
+            "availabilityRatio": 0.9011
+        },
+        {
+            "presentationCode": "379973",
+            "room": "17",
+            "start": "16:45",
+            "end": "19:39",
+            "title": "לראות את הכל",
+            "availabilityRatio": 0.8846
+        },
+        {
+            "presentationCode": "379972",
+            "room": "17",
+            "start": "20:10",
+            "end": "23:04",
+            "title": "לראות את הכל",
+            "availabilityRatio": 0.8956
+        },
+        {
+            "presentationCode": "380042",
+            "room": "17",
+            "start": "23:30",
+            "end": "02:24",
+            "title": "לראות את הכל",
+            "availabilityRatio": 0.9835
+        },
+        {
+            "presentationCode": "380046",
+            "room": "18",
+            "start": "00:05",
+            "end": "01:52",
+            "title": "חתול תעלול: הסרט",
+            "availabilityRatio": 0.973
+        },
+        {
+            "presentationCode": "380044",
+            "room": "18",
+            "start": "09:45",
+            "end": "11:05",
+            "title": "שון כבשון: מצמרר מצחוק",
+            "availabilityRatio": 0.973
+        },
+        {
+            "presentationCode": "380043",
+            "room": "18",
+            "start": "11:30",
+            "end": "13:00",
+            "title": "מיניונים ומפלצות",
+            "availabilityRatio": 0.8468
+        },
+        {
+            "presentationCode": "380045",
+            "room": "18",
+            "start": "13:25",
+            "end": "14:45",
+            "title": "שון כבשון: מצמרר מצחוק",
+            "availabilityRatio": 0.9459
+        },
+        {
+            "presentationCode": "379997",
+            "room": "18",
+            "start": "15:10",
+            "end": "18:04",
+            "title": "לראות את הכל",
+            "availabilityRatio": 0.9189
+        },
+        {
+            "presentationCode": "379996",
+            "room": "18",
+            "start": "18:30",
+            "end": "21:24",
+            "title": "לראות את הכל",
+            "availabilityRatio": 0.8288
+        },
+        {
+            "presentationCode": "379980",
+            "room": "18",
+            "start": "21:50",
+            "end": "23:37",
+            "title": "חתול תעלול: הסרט",
+            "availabilityRatio": 0.973
+        },
+        {
+            "presentationCode": "379932",
+            "room": "19",
+            "start": "12:00",
+            "end": "14:40",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.9902
+        },
+        {
+            "presentationCode": "379943",
+            "room": "19",
+            "start": "15:15",
+            "end": "17:55",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.9804
+        },
+        {
+            "presentationCode": "359424",
+            "room": "19",
+            "start": "18:30",
+            "end": "21:16",
+            "title": "חולית: חלק שני",
+            "availabilityRatio": 0.7794
+        },
+        {
+            "presentationCode": "379944",
+            "room": "19",
+            "start": "22:00",
+            "end": "00:40",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.9902
+        },
+        {
+            "presentationCode": "379948",
+            "room": "20",
+            "start": "00:00",
+            "end": "01:50",
+            "title": "מי מפחד מסנטה? 2",
+            "availabilityRatio": 1.0
+        },
+        {
+            "presentationCode": "379945",
+            "room": "20",
+            "start": "10:15",
+            "end": "11:58",
+            "title": "הקס: עולם מכושף",
+            "availabilityRatio": 0.871
+        },
+        {
+            "presentationCode": "379947",
+            "room": "20",
+            "start": "12:30",
+            "end": "14:17",
+            "title": "חתול תעלול: הסרט",
+            "availabilityRatio": 0.7339
+        },
+        {
+            "presentationCode": "379946",
+            "room": "20",
+            "start": "15:00",
+            "end": "16:43",
+            "title": "הקס: עולם מכושף",
+            "availabilityRatio": 0.6935
+        },
+        {
+            "presentationCode": "359428",
+            "room": "20",
+            "start": "17:30",
+            "end": "20:05",
+            "title": "חולית: חלק ראשון",
+            "availabilityRatio": 0.9677
+        },
+        {
+            "presentationCode": "359432",
+            "room": "20",
+            "start": "20:45",
+            "end": "23:31",
+            "title": "חולית: חלק שני",
+            "availabilityRatio": 0.9113
+        },
+        {
+            "presentationCode": "380072",
+            "room": "21",
+            "start": "11:00",
+            "end": "12:47",
+            "title": "חתול תעלול: הסרט",
+            "availabilityRatio": 0.6111
+        },
+        {
+            "presentationCode": "380073",
+            "room": "21",
+            "start": "14:00",
+            "end": "15:47",
+            "title": "חתול תעלול: הסרט",
+            "availabilityRatio": 0.8704
+        },
+        {
+            "presentationCode": "379939",
+            "room": "21",
+            "start": "17:00",
+            "end": "19:54",
+            "title": "לראות את הכל",
+            "availabilityRatio": 0.8889
+        },
+        {
+            "presentationCode": "379940",
+            "room": "21",
+            "start": "20:30",
+            "end": "23:24",
+            "title": "לראות את הכל",
+            "availabilityRatio": 1.0
+        },
+        {
+            "presentationCode": "380074",
+            "room": "22",
+            "start": "11:30",
+            "end": "13:15",
+            "title": "פגוש את הכלה",
+            "availabilityRatio": 0.7222
+        },
+        {
+            "presentationCode": "380113",
+            "room": "22",
+            "start": "14:30",
+            "end": "16:13",
+            "title": "БИЛЛИ И МИР МАГИИ - Hexed",
+            "availabilityRatio": 0.8704
+        },
+        {
+            "presentationCode": "379937",
+            "room": "22",
+            "start": "17:15",
+            "end": "19:00",
+            "title": "פגוש את הכלה",
+            "availabilityRatio": 0.8148
+        },
+        {
+            "presentationCode": "379936",
+            "room": "22",
+            "start": "19:30",
+            "end": "21:15",
+            "title": "פגוש את הכלה",
+            "availabilityRatio": 0.8889
+        },
+        {
+            "presentationCode": "379935",
+            "room": "22",
+            "start": "21:45",
+            "end": "23:30",
+            "title": "פגוש את הכלה",
+            "availabilityRatio": 0.963
+        },
+        {
+            "presentationCode": "380075",
+            "room": "23",
+            "start": "11:15",
+            "end": "13:55",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.8857
+        },
+        {
+            "presentationCode": "380076",
+            "room": "23",
+            "start": "15:00",
+            "end": "17:40",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.5571
+        },
+        {
+            "presentationCode": "379941",
+            "room": "23",
+            "start": "18:15",
+            "end": "20:55",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.7143
+        },
+        {
+            "presentationCode": "379954",
+            "room": "23",
+            "start": "21:30",
+            "end": "00:10",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.6571
+        },
+        {
+            "presentationCode": "380077",
+            "room": "24",
+            "start": "11:00",
+            "end": "12:43",
+            "title": "הקס: עולם מכושף",
+            "availabilityRatio": 0.9107
+        },
+        {
+            "presentationCode": "380078",
+            "room": "24",
+            "start": "15:30",
+            "end": "17:13",
+            "title": "הקס: עולם מכושף",
+            "availabilityRatio": 0.9286
+        },
+        {
+            "presentationCode": "379934",
+            "room": "24",
+            "start": "17:45",
+            "end": "19:28",
+            "title": "הקס: עולם מכושף",
+            "availabilityRatio": 1.0
+        },
+        {
+            "presentationCode": "379933",
+            "room": "24",
+            "start": "20:30",
+            "end": "22:15",
+            "title": "פגוש את הכלה",
+            "availabilityRatio": 0.7857
+        },
+        {
+            "presentationCode": "379950",
+            "room": "24",
+            "start": "23:00",
+            "end": "01:40",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 1.0
+        }
+    ]
+}
